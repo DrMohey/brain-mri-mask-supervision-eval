@@ -20,9 +20,9 @@ DST = ROOT / 'release' / REPO
 CODE = ['run_fusion_study_fixed.py', 'run_paper1_conservative_groupaware.py', 'run_groupaware_extended.py',
         'checkpoint_policy.py', 'fusion_interventions.py', 'evaluate_groupaware_results.py',
         'prepare_data.py', 'download_figshare.py',
-        'analyze_step1_reliability.py', 'analyze_multiseed.py', 'analyze_robustness.py', 'analyze_controls.py',
+        'analyze_step1_reliability.py', 'analyze_multiseed.py', 'analyze_robustness.py', 'analyze_controls.py', 'analyze_interaction.py',
         'analyze_split_inflation.py', 'export_checkpoint_inference.py', 'compare_runs.py',
-        'make_paper_assets.py', 'make_supp_tables.py', 'build_release.py',
+        'make_paper_assets.py', 'make_extra_figures.py', 'make_supp_tables.py', 'build_release.py',
         'RUN_GROUPAWARE_PAPER1.ps1', 'RUN_REVISION_EXPERIMENTS.ps1', 'RUN_EXTRA_SEEDS.ps1',
         'RUN_RESNET_EXPERIMENTS.ps1', 'RUN_RANDOM_SPLIT.ps1', 'RUN_CONTROLS.ps1',
         'PREDECLARED_ANALYSIS_PLAN.md', 'candidate_id_families.csv']

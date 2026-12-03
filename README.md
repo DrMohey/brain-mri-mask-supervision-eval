@@ -64,7 +64,9 @@ python analyze_multiseed.py --seeds 42 123 2026 7 314 --output results_multiseed
 python analyze_multiseed.py --backbone resnet50 --seeds 42 123 2026 --output results_multiseed_resnet50
 python analyze_robustness.py
 python analyze_controls.py
+python analyze_interaction.py
 python make_paper_assets.py --out manuscript
+python make_extra_figures.py --out manuscript   # needs the image cache for the dataset figures
 python make_supp_tables.py
 ```
 
