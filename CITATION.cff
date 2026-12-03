@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, the group-aware folds or the predictions, please cite the article."
+title: "Mask supervision, lesion pooling and data leakage in brain-tumor MRI classification: code and outputs"
+authors:
+  - family-names: Sayedelahl
+    given-names: M. A.
+    affiliation: "Department of Computer Science, Faculty of Computers and Information, Damanhour University, Egypt"
+license: MIT
+repository-code: "[GITHUB-URL]"
+version: "1.0.0"
+date-released: "2026-12-04"

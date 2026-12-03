@@ -1,0 +1,19 @@
+﻿mr_stem,possible_alias_ids,distinct_ids,total_slices,labels_by_id,different_labels_within_stem,interpretation
+MR024780,MR024780B;MR024780D;MR024780E;MR024780G,4,51,"{""MR024780B"": [""glioma""], ""MR024780D"": [""glioma""], ""MR024780E"": [""glioma""], ""MR024780G"": [""glioma""]}",False,CANDIDATE ONLY: verify original metadata; shared stem does not establish same patient
+MR026175,MR026175C;MR026175E,2,40,"{""MR026175C"": [""glioma""], ""MR026175E"": [""glioma""]}",False,CANDIDATE ONLY: verify original metadata; shared stem does not establish same patient
+MR029209,MR029209E;MR029209G;MR029209I,3,70,"{""MR029209E"": [""glioma""], ""MR029209G"": [""glioma""], ""MR029209I"": [""glioma""]}",False,CANDIDATE ONLY: verify original metadata; shared stem does not establish same patient
+MR037458,MR037458B;MR037458C,2,40,"{""MR037458B"": [""glioma""], ""MR037458C"": [""glioma""]}",False,CANDIDATE ONLY: verify original metadata; shared stem does not establish same patient
+MR039473,MR039473;MR039473B,2,38,"{""MR039473"": [""glioma""], ""MR039473B"": [""glioma""]}",False,CANDIDATE ONLY: verify original metadata; shared stem does not establish same patient
+MR040240,MR040240;MR040240B;MR040240C;MR040240D,4,97,"{""MR040240"": [""glioma""], ""MR040240B"": [""glioma""], ""MR040240C"": [""glioma""], ""MR040240D"": [""glioma""]}",False,CANDIDATE ONLY: verify original metadata; shared stem does not establish same patient
+MR048294,MR048294;MR048294B,2,37,"{""MR048294"": [""glioma""], ""MR048294B"": [""glioma""]}",False,CANDIDATE ONLY: verify original metadata; shared stem does not establish same patient
+MR048944,MR048944;MR048944B,2,36,"{""MR048944"": [""glioma""], ""MR048944B"": [""glioma""]}",False,CANDIDATE ONLY: verify original metadata; shared stem does not establish same patient
+MR048994,MR048994;MR048994B,2,43,"{""MR048994"": [""glioma""], ""MR048994B"": [""glioma""]}",False,CANDIDATE ONLY: verify original metadata; shared stem does not establish same patient
+MR049019,MR049019C;MR049019G,2,27,"{""MR049019C"": [""glioma""], ""MR049019G"": [""glioma""]}",False,CANDIDATE ONLY: verify original metadata; shared stem does not establish same patient
+MR049104,MR049104;MR049104B,2,17,"{""MR049104"": [""glioma""], ""MR049104B"": [""glioma""]}",False,CANDIDATE ONLY: verify original metadata; shared stem does not establish same patient
+MR049453,MR049453;MR049453B,2,47,"{""MR049453"": [""glioma""], ""MR049453B"": [""glioma""]}",False,CANDIDATE ONLY: verify original metadata; shared stem does not establish same patient
+MR050687,MR050687;MR050687C,2,40,"{""MR050687"": [""glioma""], ""MR050687C"": [""glioma""]}",False,CANDIDATE ONLY: verify original metadata; shared stem does not establish same patient
+MR051461,MR051461;MR051461B,2,32,"{""MR051461"": [""glioma""], ""MR051461B"": [""glioma""]}",False,CANDIDATE ONLY: verify original metadata; shared stem does not establish same patient
+MR051644,MR051644;MR051644B;MR051644C,3,88,"{""MR051644"": [""glioma""], ""MR051644B"": [""glioma""], ""MR051644C"": [""glioma""]}",False,CANDIDATE ONLY: verify original metadata; shared stem does not establish same patient
+MR051651,MR051651;MR051651B,2,36,"{""MR051651"": [""glioma""], ""MR051651B"": [""glioma""]}",False,CANDIDATE ONLY: verify original metadata; shared stem does not establish same patient
+MR051796,MR051796;MR051796B,2,31,"{""MR051796"": [""glioma""], ""MR051796B"": [""glioma""]}",False,CANDIDATE ONLY: verify original metadata; shared stem does not establish same patient
+MR053110,MR053110B;MR053110E,2,41,"{""MR053110B"": [""glioma""], ""MR053110E"": [""glioma""]}",False,CANDIDATE ONLY: verify original metadata; shared stem does not establish same patient
