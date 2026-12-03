@@ -1,0 +1,16 @@
+fold,split,slices,raw_pids,conservative_groups,test_pids_also_in_train,test_slices_with_pid_in_train
+0,train,1838,231,-1,,
+0,val,613,197,-1,,
+0,test,613,189,-1,188,611
+1,train,1838,226,-1,,
+1,val,613,202,-1,,
+1,test,613,197,-1,196,610
+2,train,1838,224,-1,,
+2,val,613,193,-1,,
+2,test,613,202,-1,196,605
+3,train,1839,228,-1,,
+3,val,612,201,-1,,
+3,test,613,193,-1,189,608
+4,train,1839,228,-1,,
+4,val,613,189,-1,,
+4,test,612,201,-1,197,607

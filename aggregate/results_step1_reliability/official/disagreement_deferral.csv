@@ -1,0 +1,2 @@
+level,method,n_units,units_all_agree,accuracy_when_all_agree,errors_when_all_agree,errors_when_disagree,aurc_disagreement
+pid,adaptive_fusion+disagreement_deferral,233,216,0.9861111111111112,3,8,0.003704417490773639

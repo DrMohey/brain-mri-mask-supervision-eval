@@ -1,0 +1,11 @@
+{
+  "selected_epoch": 21,
+  "best_patient_macro_f1": 0.9901878329128119,
+  "best_validation_ce": 0.21693537551275324,
+  "validation_dice_at_selected_epoch": 0.7440329028770546,
+  "rule": "patient_macro_f1_then_validation_ce_v2",
+  "f1_tolerance": 1e-05,
+  "ce_tolerance": 1e-06,
+  "selection_uses_test": false,
+  "dice_used_to_select_checkpoint": false
+}

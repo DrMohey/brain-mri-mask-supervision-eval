@@ -6,6 +6,6 @@ authors:
     given-names: M. A.
     affiliation: "Department of Computer Science, Faculty of Computers and Information, Damanhour University, Egypt"
 license: MIT
-repository-code: "[GITHUB-URL]"
+repository-code: "https://github.com/DrMohey/brain-mri-mask-supervision-eval"
 version: "1.0.0"
 date-released: "2026-12-04"

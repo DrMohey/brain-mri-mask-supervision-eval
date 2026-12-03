@@ -56,8 +56,11 @@ def copy(src: Path, dst: Path):
 
 
 def main():
-    if DST.exists():
-        shutil.rmtree(DST)
+    if DST.exists():  # clear old content but keep the git history
+        for p in DST.iterdir():
+            if p.name == '.git':
+                continue
+            shutil.rmtree(p) if p.is_dir() else p.unlink()
     missing = []
     for f in CODE:
         copy(ROOT / f, DST / f)

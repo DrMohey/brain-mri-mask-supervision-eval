@@ -1,7 +1,7 @@
-data/
+/data/
 *.pt
 *.pth
-*.npz.tmp
 __pycache__/
 .venv/
-results_*/
+# working copies of runs created when re-running analyses at the repo root
+/results_*/

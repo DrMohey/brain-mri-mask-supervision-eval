@@ -1,0 +1,5 @@
+{
+  "protocol_dir": "results_paper1_GROUPAWARE_seed42/real_stem",
+  "note": "Inference only from frozen best.pt; no training or selection.",
+  "qualitative_rule": "per class, held-out slices at P10/P50/P90 of adaptive-fusion slice Dice"
+}

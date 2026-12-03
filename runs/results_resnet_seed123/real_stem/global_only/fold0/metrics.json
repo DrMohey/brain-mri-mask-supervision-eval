@@ -1,0 +1,466 @@
+{
+  "slice": {
+    "n": 686,
+    "accuracy": 0.9314868804664723,
+    "macro_f1": 0.910012202562538,
+    "balanced_acc": 0.9178362573099413,
+    "macro_precision": 0.9031347194141413,
+    "macro_recall": 0.9178362573099413,
+    "confusion": [
+      [
+        114,
+        4,
+        17
+      ],
+      [
+        19,
+        361,
+        0
+      ],
+      [
+        7,
+        0,
+        164
+      ]
+    ],
+    "per_class_recall": [
+      0.8444444444444444,
+      0.95,
+      0.9590643274853801
+    ],
+    "macro_auc_ovr": 0.9796303383729832
+  },
+  "patient": {
+    "n": 48,
+    "accuracy": 0.9166666666666666,
+    "macro_f1": 0.9097863247863248,
+    "balanced_acc": 0.9133986928104575,
+    "macro_precision": 0.9098290598290598,
+    "macro_recall": 0.9133986928104575,
+    "confusion": [
+      [
+        14,
+        1,
+        2
+      ],
+      [
+        0,
+        19,
+        0
+      ],
+      [
+        1,
+        0,
+        11
+      ]
+    ],
+    "per_class_recall": [
+      0.8235294117647058,
+      1.0,
+      0.9166666666666666
+    ],
+    "macro_auc_ovr": 0.9667354573473386
+  },
+  "segmentation": {
+    "n": 686,
+    "mean_slice_dice": 0.640136827853086,
+    "mean_slice_iou": 0.5211385807929717,
+    "median_slice_dice": 0.7405742406845093,
+    "median_slice_iou": 0.5880253911018372
+  },
+  "feature_interventions": {
+    "by_mode": {
+      "native": {
+        "slice": {
+          "n": 686,
+          "accuracy": 0.9314868804664723,
+          "macro_f1": 0.910012202562538,
+          "balanced_acc": 0.9178362573099413,
+          "macro_precision": 0.9031347194141413,
+          "macro_recall": 0.9178362573099413,
+          "confusion": [
+            [
+              114,
+              4,
+              17
+            ],
+            [
+              19,
+              361,
+              0
+            ],
+            [
+              7,
+              0,
+              164
+            ]
+          ],
+          "per_class_recall": [
+            0.8444444444444444,
+            0.95,
+            0.9590643274853801
+          ],
+          "macro_auc_ovr": 0.9796303383729832
+        },
+        "patient": {
+          "n": 48,
+          "accuracy": 0.9166666666666666,
+          "macro_f1": 0.9097863247863248,
+          "balanced_acc": 0.9133986928104575,
+          "macro_precision": 0.9098290598290598,
+          "macro_recall": 0.9133986928104575,
+          "confusion": [
+            [
+              14,
+              1,
+              2
+            ],
+            [
+              0,
+              19,
+              0
+            ],
+            [
+              1,
+              0,
+              11
+            ]
+          ],
+          "per_class_recall": [
+            0.8235294117647058,
+            1.0,
+            0.9166666666666666
+          ],
+          "macro_auc_ovr": 0.9667354573473386
+        },
+        "changed_slice_predictions": 0,
+        "changed_patient_predictions": 0,
+        "mean_abs_probability_delta_slice": 0.0,
+        "mean_abs_probability_delta_patient": 0.0
+      },
+      "uniform_roi": {
+        "slice": {
+          "n": 686,
+          "accuracy": 0.9314868804664723,
+          "macro_f1": 0.910012202562538,
+          "balanced_acc": 0.9178362573099413,
+          "macro_precision": 0.9031347194141413,
+          "macro_recall": 0.9178362573099413,
+          "confusion": [
+            [
+              114,
+              4,
+              17
+            ],
+            [
+              19,
+              361,
+              0
+            ],
+            [
+              7,
+              0,
+              164
+            ]
+          ],
+          "per_class_recall": [
+            0.8444444444444444,
+            0.95,
+            0.9590643274853801
+          ],
+          "macro_auc_ovr": 0.9796303383729832
+        },
+        "patient": {
+          "n": 48,
+          "accuracy": 0.9166666666666666,
+          "macro_f1": 0.9097863247863248,
+          "balanced_acc": 0.9133986928104575,
+          "macro_precision": 0.9098290598290598,
+          "macro_recall": 0.9133986928104575,
+          "confusion": [
+            [
+              14,
+              1,
+              2
+            ],
+            [
+              0,
+              19,
+              0
+            ],
+            [
+              1,
+              0,
+              11
+            ]
+          ],
+          "per_class_recall": [
+            0.8235294117647058,
+            1.0,
+            0.9166666666666666
+          ],
+          "macro_auc_ovr": 0.9667354573473386
+        },
+        "changed_slice_predictions": 0,
+        "changed_patient_predictions": 0,
+        "mean_abs_probability_delta_slice": 0.0,
+        "mean_abs_probability_delta_patient": 0.0
+      },
+      "shifted_roi": {
+        "slice": {
+          "n": 686,
+          "accuracy": 0.9314868804664723,
+          "macro_f1": 0.910012202562538,
+          "balanced_acc": 0.9178362573099413,
+          "macro_precision": 0.9031347194141413,
+          "macro_recall": 0.9178362573099413,
+          "confusion": [
+            [
+              114,
+              4,
+              17
+            ],
+            [
+              19,
+              361,
+              0
+            ],
+            [
+              7,
+              0,
+              164
+            ]
+          ],
+          "per_class_recall": [
+            0.8444444444444444,
+            0.95,
+            0.9590643274853801
+          ],
+          "macro_auc_ovr": 0.9796303383729832
+        },
+        "patient": {
+          "n": 48,
+          "accuracy": 0.9166666666666666,
+          "macro_f1": 0.9097863247863248,
+          "balanced_acc": 0.9133986928104575,
+          "macro_precision": 0.9098290598290598,
+          "macro_recall": 0.9133986928104575,
+          "confusion": [
+            [
+              14,
+              1,
+              2
+            ],
+            [
+              0,
+              19,
+              0
+            ],
+            [
+              1,
+              0,
+              11
+            ]
+          ],
+          "per_class_recall": [
+            0.8235294117647058,
+            1.0,
+            0.9166666666666666
+          ],
+          "macro_auc_ovr": 0.9667354573473386
+        },
+        "changed_slice_predictions": 0,
+        "changed_patient_predictions": 0,
+        "mean_abs_probability_delta_slice": 0.0,
+        "mean_abs_probability_delta_patient": 0.0
+      },
+      "global_branch_only": {
+        "slice": {
+          "n": 686,
+          "accuracy": 0.9314868804664723,
+          "macro_f1": 0.910012202562538,
+          "balanced_acc": 0.9178362573099413,
+          "macro_precision": 0.9031347194141413,
+          "macro_recall": 0.9178362573099413,
+          "confusion": [
+            [
+              114,
+              4,
+              17
+            ],
+            [
+              19,
+              361,
+              0
+            ],
+            [
+              7,
+              0,
+              164
+            ]
+          ],
+          "per_class_recall": [
+            0.8444444444444444,
+            0.95,
+            0.9590643274853801
+          ],
+          "macro_auc_ovr": 0.9796303383729832
+        },
+        "patient": {
+          "n": 48,
+          "accuracy": 0.9166666666666666,
+          "macro_f1": 0.9097863247863248,
+          "balanced_acc": 0.9133986928104575,
+          "macro_precision": 0.9098290598290598,
+          "macro_recall": 0.9133986928104575,
+          "confusion": [
+            [
+              14,
+              1,
+              2
+            ],
+            [
+              0,
+              19,
+              0
+            ],
+            [
+              1,
+              0,
+              11
+            ]
+          ],
+          "per_class_recall": [
+            0.8235294117647058,
+            1.0,
+            0.9166666666666666
+          ],
+          "macro_auc_ovr": 0.9667354573473386
+        },
+        "changed_slice_predictions": 0,
+        "changed_patient_predictions": 0,
+        "mean_abs_probability_delta_slice": 0.0,
+        "mean_abs_probability_delta_patient": 0.0
+      },
+      "lesion_branch_only": {
+        "slice": {
+          "n": 686,
+          "accuracy": 0.42128279883381925,
+          "macro_f1": 0.35579673182257715,
+          "balanced_acc": 0.35438596491228075,
+          "macro_precision": 0.36884825134265853,
+          "macro_recall": 0.35438596491228075,
+          "confusion": [
+            [
+              27,
+              34,
+              74
+            ],
+            [
+              60,
+              208,
+              112
+            ],
+            [
+              62,
+              55,
+              54
+            ]
+          ],
+          "per_class_recall": [
+            0.2,
+            0.5473684210526316,
+            0.3157894736842105
+          ],
+          "macro_auc_ovr": 0.5654263296489171
+        },
+        "patient": {
+          "n": 48,
+          "accuracy": 0.3333333333333333,
+          "macro_f1": 0.29300554910311005,
+          "balanced_acc": 0.2971276229790162,
+          "macro_precision": 0.30265151515151517,
+          "macro_recall": 0.2971276229790162,
+          "confusion": [
+            [
+              3,
+              4,
+              10
+            ],
+            [
+              2,
+              12,
+              5
+            ],
+            [
+              5,
+              6,
+              1
+            ]
+          ],
+          "per_class_recall": [
+            0.17647058823529413,
+            0.631578947368421,
+            0.08333333333333333
+          ],
+          "macro_auc_ovr": 0.5262444342788601
+        },
+        "changed_slice_predictions": 391,
+        "changed_patient_predictions": 28,
+        "mean_abs_probability_delta_slice": 0.41661912202835083,
+        "mean_abs_probability_delta_patient": 0.40039169788360596
+      }
+    },
+    "mean_global_gate_weight": 0.5010892497728587,
+    "n_patients": 48
+  },
+  "occlusion": {
+    "n": 60,
+    "repeats": 5,
+    "lesion_drop": 0.17794116989959907,
+    "matched_random_background_drop": 0.02739677366281967,
+    "paired_drop_difference": 0.1505443962367794,
+    "shape_matched_fraction": 1.0
+  },
+  "provenance": "REAL_CHENG_IMAGES",
+  "study": "lesion_aware_feature_fusion_extension",
+  "method": "global_only",
+  "backbone": "deit",
+  "fold": 0,
+  "seed": 123,
+  "split_protocol": "stem",
+  "augmentation": "mri",
+  "best_epoch": 9,
+  "epochs_completed": 18,
+  "best_val_patient_macro_f1": 1.0,
+  "best_val_ce": 0.27679872974329306,
+  "best_val_dice": 0.6610913677744417,
+  "checkpoint_policy": "patient_macro_f1_then_validation_ce_v2",
+  "parameters": 42743365,
+  "train_slices": 1749,
+  "val_slices": 629,
+  "test_slices": 686,
+  "train_patients": 139,
+  "val_patients": 46,
+  "test_patients": 48,
+  "experiment_config": {
+    "lr": 0.0001,
+    "weight_decay": 0.01,
+    "seg_weight": 0.5,
+    "dice_weight": 0.5,
+    "pos_weight": 4.0,
+    "min_global_fraction": 0.2,
+    "roi_power": 2.0,
+    "patience": 9,
+    "occlusion_samples": 60,
+    "occlusion_repeats": 5,
+    "epochs_max": 30,
+    "pretrained": true,
+    "batch_size": 4,
+    "checkpoint_policy": "patient_macro_f1_then_validation_ce_v2",
+    "checkpoint_f1_tol": 1e-05,
+    "checkpoint_ce_tol": 1e-06,
+    "deterministic": true
+  },
+  "backbone_actual": "resnet50"
+}

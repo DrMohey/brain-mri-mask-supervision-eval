@@ -1,0 +1,2 @@
+contrast,seeds,mean_pp,per_seed_pp,ci_fixed_lo,ci_fixed_hi,ci_random_lo,ci_random_hi,equivalent_2pp_fixed,ensemble_only_first,ensemble_only_second,ensemble_mcnemar_p
+ref global - segfree,"42,123,2026",2.7951141615267088,+5.46 -0.35 +3.28,0.3551630021909681,5.540492219242584,-1.1138765106461022,6.596536826401711,False,8,4,0.3876953125
